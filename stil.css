@@ -1,5 +1,5 @@
 @font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--ink:#0f1a4a;--tyst:#566089;--bla:#3a5be6;--kant:max(24px,calc((100vw - 1080px)/2));color-scheme:light}
+:root{--ink:#0f1a4a;--tyst:#566089;--bla:#2f55d4;--kant:max(24px,calc((100vw - 1080px)/2));color-scheme:light}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 Inter,system-ui,sans-serif;letter-spacing:-.008em;min-height:100vh;display:flex;flex-direction:column}
@@ -40,7 +40,7 @@ img{display:block;max-width:100%;height:auto}
 .fot a:last-child{margin-left:auto}
 
 .lag{max-width:712px;margin:0 auto;padding:clamp(32px,6vh,64px) 24px 100px}
-.lag h1{font-size:clamp(2.2rem,5.4vw,3.2rem)}.lag h2{font-size:1.25rem;letter-spacing:-.015em;margin:38px 0 8px}.lag .datum{margin-top:14px}
+.lag h1{font-size:clamp(2.2rem,5.4vw,3.2rem)}.lag h2{font-size:1.25rem;letter-spacing:-.015em;margin:38px 0 8px}.lag .datum{margin-top:14px}.lag p+p,.lag p+ul,.lag ul+p{margin-top:12px}.lag ul{margin:0;padding-left:1.15em;color:var(--tyst);max-width:58ch}.lag li{margin-top:7px}.lag li:first-child{margin-top:0}.lag li::marker{color:var(--bla)}
 .kod{max-width:520px;margin:0 auto;padding:clamp(24px,6vh,64px) 24px 90px;text-align:center}.kod img{margin:0 auto 28px;width:150px}
 .kod h1{font-size:clamp(2.1rem,7vw,2.9rem)}.kod p{margin:18px auto 0}
 .koden{font-size:clamp(2rem,10vw,2.9rem);font-weight:720;letter-spacing:.06em;color:var(--ink);line-height:1.1;margin-top:30px!important}
