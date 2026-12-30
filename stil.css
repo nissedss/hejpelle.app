@@ -1,0 +1,48 @@
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#0f1a4a;--tyst:#566089;--bla:#3a5be6;--kant:max(24px,calc((100vw - 1080px)/2));color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 Inter,system-ui,sans-serif;letter-spacing:-.008em;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2.6rem,6.4vw,4.75rem);font-weight:760;line-height:1.02;letter-spacing:-.038em}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:720;line-height:1.15;letter-spacing:-.026em}
+p{color:var(--tyst);max-width:58ch}
+a{color:var(--bla);text-underline-offset:.2em;text-decoration-thickness:1px}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--bla);outline-offset:3px;border-radius:6px}
+.hoppa{position:absolute;left:-999px}.hoppa:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:9}
+
+.topp{display:flex;justify-content:space-between;align-items:center;padding:24px var(--kant)}
+.topp a{color:var(--ink);text-decoration:none;font-weight:560}
+.namn{display:flex;align-items:center;gap:11px;font-weight:700!important}
+.namn img{border-radius:9px}
+
+.start{padding:clamp(40px,8vh,88px) var(--kant) 0}
+.start p{font-size:clamp(1.12rem,1.9vw,1.32rem);line-height:1.45;margin-top:22px;max-width:33em}
+.start .snart{color:var(--ink);font-size:1.05rem;font-weight:620;margin-top:26px}
+
+.bilder{display:flex;gap:18px;list-style:none;margin:0;padding:clamp(40px,7vh,68px) var(--kant) 8px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:var(--kant);scrollbar-width:none}
+.bilder::-webkit-scrollbar{display:none}
+.bilder li{flex:none;width:clamp(236px,23vw,292px);scroll-snap-align:start}
+.bilder img{width:100%;border-radius:30px}
+.pilar{display:flex;gap:10px;justify-content:flex-end;padding:18px var(--kant) 0}
+.pilar button{width:46px;height:46px;border:1px solid #d6dbee;border-radius:50%;background:#fff;cursor:pointer;display:grid;place-items:center}
+.pilar button:hover:not(:disabled){border-color:var(--ink)}.pilar button:disabled{opacity:.35;cursor:default}
+.pilar svg{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pilar button:first-child svg{transform:scaleX(-1)}
+
+.tryggt{padding:clamp(64px,11vh,120px) var(--kant)}
+.tryggt p{margin-top:16px;font-size:1.12rem}
+
+.fot{padding:28px var(--kant) 44px;border-top:1px solid #e6e9f5;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:.94rem}
+.fot a{color:var(--tyst);text-decoration:none}.fot a:hover,.topp a:hover{text-decoration:underline}
+.fot a:last-child{margin-left:auto}
+
+.lag{max-width:712px;margin:0 auto;padding:clamp(32px,6vh,64px) 24px 100px}
+.lag h1{font-size:clamp(2.2rem,5.4vw,3.2rem)}.lag h2{font-size:1.25rem;letter-spacing:-.015em;margin:38px 0 8px}.lag .datum{margin-top:14px}
+.kod{max-width:520px;margin:0 auto;padding:clamp(24px,6vh,64px) 24px 90px;text-align:center}.kod img{margin:0 auto 28px;width:150px}
+.kod h1{font-size:clamp(2.1rem,7vw,2.9rem)}.kod p{margin:18px auto 0}
+.koden{font-size:clamp(2rem,10vw,2.9rem);font-weight:720;letter-spacing:.06em;color:var(--ink);line-height:1.1;margin-top:30px!important}
+.knapp{display:inline-block;margin-top:26px;background:var(--bla);color:#fff;font-weight:650;text-decoration:none;padding:17px 30px;border-radius:999px}
+@media (max-width:600px){.pilar{display:none}.bilder{gap:12px}.bilder img{border-radius:26px}.fot a:last-child{margin-left:0}}

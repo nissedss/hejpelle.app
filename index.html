@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hej Pelle, läxappen för hela familjen</title>
+<meta name="description" content="Hjälps åt med läxorna, lite varje dag. Läs, öva glosor, dela läxor med klassen och ge stjärnor.">
+<meta property="og:title" content="Hej Pelle, läxappen för hela familjen">
+<meta property="og:description" content="Hjälps åt med läxorna, lite varje dag. Läs, öva glosor, dela läxor med klassen och ge stjärnor.">
+<meta property="og:image" content="https://hejpelle.app/dela.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/ikon.png">
+<link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body class="">
+<a class="hoppa" href="#innehall">Hoppa till innehållet</a>
+<header class="topp">
+<a class="namn" href="/"><img src="/ikon.png" alt="" width="36" height="36">Hej Pelle</a>
+<a href="/support">Hjälp</a>
+</header>
+<main id="innehall">
+<section class="start"><h1>Lyckas med skolans läxor</h1>
+<p>Hej Pelle är läxappen för familjer med barn i grundskolan. Barnet ser vad som ska göras idag, läser och övar glosor. Du ser när det är klart.</p>
+<p class="snart">Kommer snart till App Store</p></section>
+<ul class="bilder" id="bilder" tabindex="0" aria-label="Bilder från appen"><li><img src="/1-hjalps-at.webp" alt="Hjälps åt med läxorna. Lite varje dag, med läsning, glosor och räkning direkt i appen." width="780" height="1691"></li><li><img src="/2-dela-med-klassen.webp" alt="Dela läxorna med klassen. Klassen ser läxorna, aldrig namn, resultat eller stjärnor." width="780" height="1691"></li><li><img src="/3-hall-koll.webp" alt="Håll koll och ge belöning. Godkänn med ett tryck, och låt stjärnorna räcka till något ni har bestämt." width="780" height="1691"></li><li><img src="/4-bokhylla.webp" alt="Fyll bokhyllan och läs tillsammans. Varje bok får sin plats, och klassens bokhög växer." width="780" height="1691"></li><li><img src="/5-valj-din-pelle.webp" alt="Välj en Pelle som är du. Varje barn väljer sin egen figur." width="780" height="1691" loading="lazy"></li><li><img src="/6-alla-barn.webp" alt="Alla barn på samma ställe. Varje barn har sin egen vy, och du ser hela familjen på en gång." width="780" height="1691" loading="lazy"></li><li><img src="/7-ova.webp" alt="Öva tills det sitter. Det som blir fel kommer tillbaka en annan dag." width="780" height="1691" loading="lazy"></li></ul>
+<div class="pilar"><button type="button" id="bak" aria-label="Föregående bilder"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></button><button type="button" id="fram" aria-label="Fler bilder"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3l7 7-7 7"/></svg></button></div>
+<section class="tryggt"><h2>Tryggt för barn</h2>
+<p>Klassen ser läxan, aldrig ditt barns namn eller resultat. Appen har ingen reklam och inga spårningsverktyg. <a href="/integritet">Läs integritetspolicyn</a></p></section>
+</main>
+<footer class="fot"><a href="/integritet">Integritetspolicy</a><a href="/villkor">Användarvillkor</a><a href="/support">Hjälp</a><a href="mailto:hej@hejpelle.app">hej@hejpelle.app</a></footer>
+<script>
+const rad=document.getElementById('bilder'),bak=document.getElementById('bak'),fram=document.getElementById('fram');
+const mjuk=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+function lage(){bak.disabled=rad.scrollLeft<8;fram.disabled=rad.scrollLeft+rad.clientWidth>rad.scrollWidth-8}
+function ga(h){rad.scrollBy({left:h*(rad.firstElementChild.offsetWidth+18)*2,behavior:mjuk})}
+bak.onclick=()=>ga(-1);fram.onclick=()=>ga(1);rad.addEventListener('scroll',lage,{passive:true});addEventListener('resize',lage);lage();
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbjudan till klassen – Hej Pelle</title>
+<meta name="description" content="Gå med i klassen i Hej Pelle. Klassen ser läxorna, aldrig ditt barns namn eller resultat.">
+<meta property="og:title" content="Inbjudan till klassen – Hej Pelle">
+<meta property="og:description" content="Gå med i klassen i Hej Pelle. Klassen ser läxorna, aldrig ditt barns namn eller resultat.">
+<meta property="og:image" content="https://hejpelle.app/dela.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/ikon.png">
+<link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body class="">
+<a class="hoppa" href="#innehall">Hoppa till innehållet</a>
+<header class="topp">
+<a class="namn" href="/"><img src="/ikon.png" alt="" width="36" height="36">Hej Pelle</a>
+<a href="/support">Hjälp</a>
+</header>
+<main id="innehall">
+<section class="kod"><img src="/glad.webp" alt="" width="180">
+<div id="klass" hidden><h1>Du är inbjuden till klassen</h1><p>En förälder i klassen använder Hej Pelle för läxorna och vill ha med er.</p><p class="koden" id="koden"></p><a class="knapp" id="oppna" href="#">Öppna i Hej Pelle</a><p>Har du inte appen än? Installera den och öppna länken igen. Du kan också skriva koden i appen, under Skola och klass. Klassen ser aldrig ditt barns namn eller resultat.</p></div>
+<div id="fel"><h1>Länken är inte hel</h1><p>Öppna den igen från klassens chatt, eller be om en ny.</p></div></section>
+</main>
+<footer class="fot"><a href="/integritet">Integritetspolicy</a><a href="/villkor">Användarvillkor</a><a href="/support">Hjälp</a><a href="mailto:hej@hejpelle.app">hej@hejpelle.app</a></footer>
+<script>
+function las(){const r=/^\/k\/([A-Za-z0-9]{4})-?([A-Za-z0-9]{4})\/?$/.exec(location.pathname)||/^#([A-Za-z0-9]{4})-?([A-Za-z0-9]{4})$/.exec(location.hash),$=i=>document.getElementById(i);
+$('klass').hidden=!r;$('fel').hidden=!!r;if(!r)return;const a=r[1].toUpperCase(),b=r[2].toUpperCase();document.title='Inbjudan till klassen – Hej Pelle';$('koden').textContent=a+'-'+b;$('oppna').href='p10f5e9bae091478c80fbb1ddbc7834b0://k/'+a+b}
+las();addEventListener('hashchange',las);
+</script>
+</body>
+</html>
